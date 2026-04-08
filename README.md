@@ -11,7 +11,7 @@ Python odaklı araçlar geliştiren ve yazılım mimarisiyle ilgilenen bir geli�
 ---
 
 ## 🚀 Neler Yapıyorum?
-- 🌱 **C#, C++, Java ve Haxe** dillerinde kendimi geliştiriyorum.
+- 🌱 **C# ve Python** dillerinde kendimi geliştiriyorum.
 - 🛠️ Windows sistem optimizasyonu ve özelleştirme araçları geliştiriyorum.
 - 🎨 Tasarımda minimalist ve monokrom estetiği seviyorum.
 
