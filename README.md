@@ -19,17 +19,17 @@ Python odaklı araçlar geliştiren ve yazılım mimarisiyle ilgilenen bir geli�
 
 ## 🛠️ Tech Stack
 
-### Languages
+### Languages:
 ![Python](https://img.shields.io/badge/Python-333333?style=for-the-badge&logo=python&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-333333?style=for-the-badge&logo=csharp&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-333333?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-333333?style=for-the-badge&logo=css&logoColor=white)
 
-### Tools & Frameworks
+### Tools & Frameworks:
 ![Tkinter](https://img.shields.io/badge/Tkinter-333333?style=for-the-badge&logo=python&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-333333?style=for-the-badge&logo=dotnet&logoColor=white)
 
-### Desig
+### Design:
 ![Blender](https://img.shields.io/badge/Blender-333333?style=for-the-badge&logo=blender&logoColor=white)
 
 ---
